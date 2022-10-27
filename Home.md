@@ -4,7 +4,7 @@
 
 ## Datos del proyecto 
 
-Se llevara a cabo un diseño lan añadiendo una VPN site to site, el cual será elaborado en el software de GNS3, 
+Se llevara a cabo un diseño LAN añadiendo una VPN site to site, el cual será elaborado en el software de GNS3, con lo que se quiere alcanzar es la conexión de diferentes áreas para permitir la comunicación de departamento a departamento. 
 
 
 
