@@ -53,3 +53,10 @@ _**IMAGEN CON FINES DEMOSTRATIVOS**_
 DESCRIBIR CADA UNO DE LOS RECURSOS
 
 ## Diseño de Red
+IMAGEN DE RED EN GNS3
+
+## Recursos utilizados dentro de GNS3
+* 6 computadoras
+* 3 switch
+* 2 fortigate
+* 1 nube
