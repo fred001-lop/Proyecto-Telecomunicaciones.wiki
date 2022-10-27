@@ -49,3 +49,7 @@ _**IMAGEN CON FINES DEMOSTRATIVOS**_
 * VirtualBox
 * Putty
 * WinSCP
+
+DESCRIBIR CADA UNO DE LOS RECURSOS
+
+## Diseño de Red
