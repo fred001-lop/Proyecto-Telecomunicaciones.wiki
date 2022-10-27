@@ -39,3 +39,8 @@ _**IMAGEN CON FINES DEMOSTRATIVOS**_
 ### Ventajas de una VPN site to site
 * Mayor seguridad
 * Escalabilidad
+
+
+***
+
+## Recursos a utilizar
