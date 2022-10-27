@@ -44,3 +44,8 @@ _**IMAGEN CON FINES DEMOSTRATIVOS**_
 ***
 
 ## Recursos a utilizar
+
+* GNS3
+* VirtualBox
+* Putty
+* WinSCP
