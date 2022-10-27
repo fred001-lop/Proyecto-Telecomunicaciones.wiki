@@ -1,9 +1,15 @@
 # Proyecto Telecomunicaciones 
+# Diseño de red LAN implementando VPN site to site
 ***
 
-## Diseño de red LAN implementando VPN site to site
+## Datos del proyecto 
 
-## ****¿Que es diseño LAN?****
+Se llevara a cabo un diseño lan añadiendo una VPN site to site, el cual será elaborado en el software de GNS3, 
+
+
+
+
+****¿Que es diseño LAN?****
 
 Es una red de área local, el cual conecta computadoras y diferentes servicios, en un área que es relativamente pequeña, 
 tiene una extensión limitada, esta usualmente es usada en empresas para la conexión de distintas dispositivos para que tengan comunicación 
@@ -15,7 +21,7 @@ entre cada uno de ellos. La red LAN tiene un alcance bien definido con pequeñas
  ******_IMAGEN CON FINES DEMOSTRATIVOS_******
 
 
-## ¿Qué es VPN site to site?
+**¿Qué es VPN site to site?**
 
 Permite establecer conexiones entre múltiples ubicaciones de una forma segura a través de una red pública, extiende la red una compañía haciendo así que los recursos informáticos  de una ubicación estén disponibles en otras ubicaciones.
 
