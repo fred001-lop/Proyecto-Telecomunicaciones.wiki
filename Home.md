@@ -20,6 +20,13 @@ entre cada uno de ellos. La red LAN tiene un alcance bien definido con pequeñas
 
  ******_IMAGEN CON FINES DEMOSTRATIVOS_******
 
+### Ventajas de una red LAN
+
+* Comunicación más ágil
+* Acceso a datos de manera más eficiente
+* Incremento de la seguridad informática
+
+
 
 **¿Qué es VPN site to site?**
 
@@ -28,3 +35,7 @@ Permite establecer conexiones entre múltiples ubicaciones de una forma segura a
 ![](https://i.ibb.co/cLcH3zB/images.png)
 
 _**IMAGEN CON FINES DEMOSTRATIVOS**_
+
+### Ventajas de una VPN site to site
+* Mayor seguridad
+* Escalabilidad
