@@ -62,4 +62,3 @@ _**IMAGEN CON FINES DEMOSTRATIVOS**_
 * 1 nube
 
 
-# Desarrollo
