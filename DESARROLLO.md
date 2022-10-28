@@ -17,6 +17,8 @@ Se realizo la configuración de vlan en los switch de cada departamento, así co
 
 
 
+
+
 ### ****Configuración en switch de gns3****
 
 
@@ -44,3 +46,9 @@ Se realizo la configuración de vlan en los switch de cada departamento, así co
 
 
 **Fortigate 2**
+
+![](https://i.ibb.co/zH8T2hd/2022-10-28-6.png)
+
+
+
+## Configuración de VPN SITE TO SITE
