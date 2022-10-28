@@ -2,5 +2,30 @@
 
 Se realizo la configuración de vlan en los switch de cada departamento, así como en el fortigate.
 
+
+### ****Configuración en fortigate****
+
+**Fortigate 1**
 ![](https://i.ibb.co/jkfZZkp/2022-10-28-2.png)
-****Configuración en fortigate****
+***
+
+
+
+**Fortigate 2**
+
+![](https://i.ibb.co/3mFDV8p/2022-10-28-3.png)
+
+
+
+### ****Configuración en switch de gns3****
+
+
+****Switch 1****
+
+
+
+
+
+****Switch 2****
+
+![](https://i.ibb.co/1bQdB2n/2022-10-28-2.png)
