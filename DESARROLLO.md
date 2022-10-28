@@ -22,6 +22,7 @@ Se realizo la configuración de vlan en los switch de cada departamento, así co
 
 ****Switch 1****
 
+![](https://i.ibb.co/s3kWfKy/2022-10-28-4.png)
 
 
 
