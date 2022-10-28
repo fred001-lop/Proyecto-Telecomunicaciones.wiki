@@ -30,3 +30,17 @@ Se realizo la configuración de vlan en los switch de cada departamento, así co
 ****Switch 2****
 
 ![](https://i.ibb.co/1bQdB2n/2022-10-28-2.png)
+
+
+
+### Realización de zona en fortigate, para la comunicación dentro del departamento
+
+
+**Fortigate 1**
+
+![](https://i.ibb.co/WnSMGt9/2022-10-28-5.png)
+
+
+
+
+**Fortigate 2**
