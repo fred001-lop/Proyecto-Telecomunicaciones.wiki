@@ -68,3 +68,12 @@ Edición en Fortigate para la creación de Vpn Site to Site
 
 ![](https://i.ibb.co/Qp9yqTy/2022-10-28-12.png)
 
+
+# Conexión
+
+Verificación de conexión entre departamentos
+
+Realizamos un mensaje a través de un ping de una computadora a otra, para corroborar que si hay comunicación a través de la VPN site to site
+
+![](https://i.ibb.co/r4mpgQL/2022-10-28-13.png)
+
