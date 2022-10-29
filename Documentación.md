@@ -53,7 +53,7 @@ _**IMAGEN CON FINES DEMOSTRATIVOS**_
 
 
 ## Diseño de Red
-![](https://i.ibb.co/dbDFgGq/2022-10-29.png)
+
 
 ## Recursos utilizados dentro de GNS3
 * 6 computadoras
