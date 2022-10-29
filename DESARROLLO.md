@@ -52,3 +52,19 @@ Se realizo la configuración de vlan en los switch de cada departamento, así co
 
 
 ## Configuración de VPN SITE TO SITE
+
+Edición en Fortigate para la creación de Vpn Site to Site
+
+
+**Fortigate 1**
+
+![](https://i.ibb.co/8DzK3Z7/2022-10-28-9.png)
+
+![](https://i.ibb.co/sgFWxg0/2022-10-28-11.png)
+
+**Fortigate 2**
+
+![](https://i.ibb.co/sgFWxg0/2022-10-28-11.png)
+
+![](https://i.ibb.co/Qp9yqTy/2022-10-28-12.png)
+
