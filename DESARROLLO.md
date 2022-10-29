@@ -1,7 +1,7 @@
 # Implementación
 
 ### Errores 
-Se efectuaron primeros diseños de red, los cuales no cumplieron con lo esperado, por lo tanto se plantearon como errores.
+Se efectuaron primeros diseños de red, los cuales no cumplieron con lo deseado, por lo tanto se plantearon como errores.
 
 ****Primer diseño realizado****
 
@@ -22,7 +22,9 @@ Se efectuaron primeros diseños de red, los cuales no cumplieron con lo esperado
 
 
 ### ****Configuración en fortigate****
+
 Se realizo la configuración de vlan en los switch de cada departamento, así como en el fortigate.
+
 **Fortigate 1**
 ![](https://i.ibb.co/jkfZZkp/2022-10-28-2.png)
 ***
