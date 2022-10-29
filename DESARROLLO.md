@@ -15,7 +15,7 @@ Se efectuaron primeros diseños de red, los cuales no cumplieron con lo deseado,
 
 ****Diseño Final****
 
-![](https://i.ibb.co/ZXYJtfY/2022-10-27-11.png)
+![](hhttps://i.ibb.co/dbDFgGq/2022-10-29.png)
 
 
 
